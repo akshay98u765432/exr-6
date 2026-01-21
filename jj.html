@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiplication Table</title>
+
+    <script>
+        function showTable() {
+            var n = document.getElementById("num").value;
+            var result = "";
+
+            for (var i = 1; i <= 10; i++) {
+                result = result + n + " x " + i + " = " + (n * i) + "<br>";
+            }
+
+            document.getElementById("output").innerHTML = result;
+        }
+    </script>
+</head>
+
+<body>
+    <h3>Multiplication Table</h3>
+
+    Enter a number:
+    <input type="text" id="num">
+
+    <input type="button" value="Show Table" onclick="showTable()">
+
+    <br><br>
+
+    <div id="output"></div>
+</body>
+</html>

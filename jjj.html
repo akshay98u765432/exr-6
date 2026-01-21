@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Show and Hide Password</title>
+
+    <script>
+        function togglePassword() {
+            var pwd = document.getElementById("password");
+
+            if (pwd.type == "password") {
+                pwd.type = "text";     // Show password
+            } else {
+                pwd.type = "password"; // Hide password
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <h3>Show / Hide Password</h3>
+
+    Enter Password:
+    <input type="password" id="password">
+
+    <br><br>
+
+    <input type="checkbox" onclick="togglePassword()"> Show Password
+</body>
+</html>

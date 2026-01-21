@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Display Date and Factorial</title>
+
+    <script>
+        // Function to display current date in textbox
+        function displayDate() {
+            var today = new Date();
+            var date = today.toLocaleDateString();
+
+            alert("Today's Date is: " + date);
+
+            document.getElementById("txtDate").value = date;
+        }
+
+        // Function to calculate factorial using prompt
+        function calculateFactorial() {
+            var n = prompt("Enter a number:");
+            var fact = 1;
+
+            for (var i = 1; i <= n; i++) {
+                fact = fact * i;
+            }
+
+            alert("Factorial of " + n + " is: " + fact);
+        }
+    </script>
+</head>
+
+<body>
+    <input type="button" value="Display Date" onclick="displayDate()">
+
+    <input type="text" id="txtDate" style="width:200px;" readonly>
+
+    <input type="button" value="Calculate Factorial" onclick="calculateFactorial()">
+</body>
+</html>
